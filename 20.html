@@ -1,0 +1,13 @@
+<form>
+
+    <input id="name">
+
+    <button>Submit</button>
+
+</form>
+
+<script>
+    let p = new URLSearchParams(location.search);
+
+    document.getElementById("name").value = p.get("name");
+</script>

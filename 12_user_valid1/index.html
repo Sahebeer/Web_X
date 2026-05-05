@@ -1,0 +1,21 @@
+<html>
+
+<body>
+    Username: <input type="text" id="u">
+    <button onclick="checkUser()">Submit</button>
+    <p id="msg"></p>
+
+    <script>
+        function checkUser() {
+            var x = new XMLHttpRequest();
+            var u = document.getElementById("u").value;
+            x.onload = function() {
+                document.getElementById("msg").innerHTML = this.responseText;
+            };
+            x.open("GET", "validate.php?u=" + u, true);
+            x.send();
+        }
+    </script>
+</body>
+
+</html>

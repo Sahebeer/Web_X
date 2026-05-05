@@ -1,0 +1,15 @@
+<h2>Feedback System</h2>
+
+<input [(ngModel)]="name" placeholder="Your Name"><br><br>
+<textarea [(ngModel)]="message" placeholder="Your Feedback"></textarea><br><br>
+
+<button (click)="submitFeedback()">Submit</button>
+
+<hr>
+
+<h3>All Feedback</h3>
+<ul>
+    <li *ngFor="let f of feedbackList">
+        <b>{{f.name}}:</b> {{f.message}}
+    </li>
+</ul>

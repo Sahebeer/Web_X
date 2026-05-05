@@ -1,0 +1,7 @@
+npm i -g @angular/cli
+
+ng new (name of app)
+
+cd (name of app)
+
+ng g c (name of class)

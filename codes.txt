@@ -1,0 +1,19 @@
+from http.server import HTTPServer, SimpleHTTPRequestHandler
+
+class Handler(SimpleHTTPRequestHandler):
+    def do_GET(self):
+        if self.path.startswith('/val?username='):
+            self.send_response(200)
+            self.end_headers()
+            users = ["admin","root","harsh","sunny","sahebjot","saheber"]
+            res = "User Valid!" if self.path.split("=")[1] in users else "User Invalid!"
+            self.wfile.write(res.encode())
+        else:
+            super().do_GET()
+
+print("server running on http://localhost:8001")
+HTTPServer(('',8001),Handler).serve_forever()
+
+
+
+from http.server import HTTPServer, SimpleHTTPReque

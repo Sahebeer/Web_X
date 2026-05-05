@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <h3>Safe XSS Demo</h3>
+
+    <input id="msg" placeholder="Enter message">
+    <button onclick="show()">Show</button>
+
+    <p id="out"></p>
+
+    <script>
+        function show() {
+            let m = document.getElementById("msg").value;
+
+            // SAFE: using innerText (no HTML execution)
+            document.getElementById("out").innerText = m;
+        }
+    </script>
+
+</body>
+
+</html>

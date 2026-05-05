@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <p id="out"></p>
+    <script>
+        let a = parseFloat(prompt("Enter First Number: "));
+        let b = parseFloat(prompt("Enter Second Number: "));
+        let op = prompt("Enter operator (+, -, *, /): ");
+
+        switch (op) {
+            case "+":
+                ans = a + b;
+                break;
+            case "-":
+                ans = a - b
+                break;
+            case "*":
+                ans = a * b
+                break;
+            case "/":
+                ans = a / b
+                break;
+            default:
+                console.log("Invalid operator");
+        }
+        document.getElementById("out").innerText = ans;
+    </script>
+
+
+</body>
+
+</html>

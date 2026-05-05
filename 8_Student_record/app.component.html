@@ -1,0 +1,26 @@
+<h2>Student Record System</h2>
+
+<input [(ngModel)]="name" placeholder="Enter Name">
+<input [(ngModel)]="branch" placeholder="Enter Branch">
+
+<button *ngIf="!editId" (click)="addStudent()">Add</button>
+<button *ngIf="editId" (click)="updateStudent()">Update</button>
+
+<hr>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Branch</th>
+        <th>Actions</th>
+    </tr>
+
+    <tr *ngFor="let s of students">
+        <td>{{s.name}}</td>
+        <td>{{s.branch}}</td>
+        <td>
+            <button (click)="editStudent(s)">Edit</button>
+            <button (click)="deleteStudent(s.id)">Delete</button>
+        </td>
+    </tr>
+</table>

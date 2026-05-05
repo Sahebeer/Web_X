@@ -1,0 +1,23 @@
+<h2>User Form</h2>
+
+<form #f="ngForm" (ngSubmit)="submit(f)">
+
+    <label>Name:</label>
+    <input name="name" ngModel required minlength="3">
+    <span *ngIf="f.submitted && f.controls.name?.invalid">
+    Invalid Name
+  </span>
+    <br><br>
+
+    <label>Email:</label>
+    <input name="email" ngModel required email>
+    <span *ngIf="f.submitted && f.controls.email?.invalid">
+    Invalid Email
+  </span>
+    <br><br>
+
+    <button type="submit" [disabled]="!f.valid">Submit</button>
+
+</form>
+
+<p>{{message}}</p>

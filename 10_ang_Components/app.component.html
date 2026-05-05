@@ -1,0 +1,14 @@
+<h2>Angular Demo Page</h2>
+
+<button (click)="toggle()">Toggle Message</button>
+
+<p *ngIf="showMessage">Welcome to Angular Application</p>
+
+<hr>
+
+<h3>Technologies</h3>
+<ul>
+    <li *ngFor="let item of items">
+        {{item.name}} - {{item.type}}
+    </li>
+</ul>

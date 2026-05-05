@@ -1,0 +1,19 @@
+<html>
+
+<body>
+    <button onclick="loadData()">Load</button>
+    <div id="d"></div>
+
+    <script>
+        function loadData() {
+            var x = new XMLHttpRequest();
+            x.onload = function() {
+                document.getElementById("d").innerHTML = this.responseText;
+            };
+            x.open("GET", "data.txt", true);
+            x.send();
+        }
+    </script>
+</body>
+
+</html>

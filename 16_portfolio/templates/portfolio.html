@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h1>{{name}} - Portfolio</h1>
+    <h1>{{college}}</h1>
+    <h1>{{skills}}</h1>
+    <h2>Projects</h2>
+    <ul>
+        {% for p in projects %}
+        <li>{{p}}</li>
+        {% endfor %}
+    </ul>
+</body>
+
+</html>

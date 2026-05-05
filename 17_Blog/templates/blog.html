@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h1>Blogs</h1>
+
+    <form action="/add" method="post">
+        <input name="title" placeholder="Enter Title"><br>
+        <textarea name="body" placeholder="Write Here"></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <h2>Posts</h2>
+    {% for p in posts %}
+    <h3>Title: {{p.title}}</h3>
+    <p>{{p.body}}</p>
+    {% endfor %}
+
+</body>
+
+</html>

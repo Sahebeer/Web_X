@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h1> Feedback Form</h1>
+
+    <form method="post">
+        <input type="text" name="name" placeholder="Enter Your Name"><br>
+        <textarea name="comment" placeholder="Your Feedback"></textarea></br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <h2>All Feedbacks</h2>
+    {% for f in feedback_list %}
+    <p><b>{{f.name}}</b>: {{f.comment}}</p>
+    {% endfor %}
+</body>
+
+</html>
